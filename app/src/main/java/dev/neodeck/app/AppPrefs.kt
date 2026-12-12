@@ -19,7 +19,7 @@ object AppPrefs {
         themeMode = prefs.getInt("theme_mode", 0)
     }
 
-    fun setThemeMode(mode: Int) {
+    fun updateThemeMode(mode: Int) {
         themeMode = mode
         prefs.edit().putInt("theme_mode", mode).apply()
     }

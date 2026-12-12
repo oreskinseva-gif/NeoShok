@@ -107,13 +107,13 @@ private fun ThemeOption(title: String, subtitle: String, mode: Int) {
     Row(
         modifier = Modifier
             .fillMaxWidth()
-            .clickable { AppPrefs.setThemeMode(mode) }
+            .clickable { AppPrefs.updateThemeMode(mode) }
             .padding(horizontal = 12.dp, vertical = 10.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
         RadioButton(
             selected = AppPrefs.themeMode == mode,
-            onClick = { AppPrefs.setThemeMode(mode) },
+            onClick = { AppPrefs.updateThemeMode(mode) },
         )
         Column(modifier = Modifier.padding(start = 8.dp)) {
             Text(text = title, style = MaterialTheme.typography.bodyLarge)
